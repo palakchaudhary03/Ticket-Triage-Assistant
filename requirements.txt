@@ -1,0 +1,6 @@
+streamlit
+python-dotenv
+email-validator
+requests
+google-genai
+pytest
